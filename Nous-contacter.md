@@ -1,4 +1,3 @@
-# Nous contacter
 Vous avez une question, vous souhaitez un support professionnel ?
 
 N’hésitez pas à nous contacter à tout moment en sélectionnant le canal que vous préférez sur la page : 
